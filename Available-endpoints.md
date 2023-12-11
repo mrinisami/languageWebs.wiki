@@ -46,7 +46,7 @@ Request params
   modifiedAt: sortCriteria
 }
 ```
-## Response
+### Response
 ```
 {
   contractsDto:
@@ -61,5 +61,14 @@ Request params
     dueDate: Long,
   ...
   ]
+}
+```
+- PUT `/contracts/{contractId}`
+### Request Body
+```
+{
+  filePath: String,
+  status: String,
+  dueDate: Long
 }
 ```
